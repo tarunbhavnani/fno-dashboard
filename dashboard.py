@@ -467,55 +467,55 @@ st.dataframe(
 # TICKER SELECTION
 # --------------------------------------------------
 
-if not holdings.empty:
+# if not holdings.empty:
 
-    ticker = st.selectbox(
-        "Select Ticker to view chart",
-        options=holdings["Ticker"].tolist(),
-        key="selected_ticker"
-    )
+#     ticker = st.selectbox(
+#         "Select Ticker to view chart",
+#         options=holdings["Ticker"].tolist(),
+#         key="selected_ticker"
+#     )
 
 
-    # --------------------------------------------------
-    # PRICE CHART
-    # --------------------------------------------------
+#     # --------------------------------------------------
+#     # PRICE CHART
+#     # --------------------------------------------------
 
-    if ticker:
+#     if ticker:
 
-        df = data[ticker].copy()
+#         df = data[ticker].copy()
 
-        st.subheader(f"{ticker} - Price Chart")
+#         st.subheader(f"{ticker} - Price Chart")
 
-        # Prepare date index
-        if "date" in df.columns:
+#         # Prepare date index
+#         if "date" in df.columns:
 
-            df["date"] = pd.to_datetime(df["date"])
-            df = df.set_index("date")
+#             df["date"] = pd.to_datetime(df["date"])
+#             df = df.set_index("date")
 
-        else:
+#         else:
 
-            df.index = pd.to_datetime(df.index)
+#             df.index = pd.to_datetime(df.index)
 
-        # Select chart columns
-        chart_cols = ["Close"]
+#         # Select chart columns
+#         chart_cols = ["Close"]
 
-        for col in ["SMA25", "SMA100"]:
-            if col in df.columns:
-                chart_cols.append(col)
+#         for col in ["SMA25", "SMA100"]:
+#             if col in df.columns:
+#                 chart_cols.append(col)
 
-        chart_data = df[chart_cols].copy()
+#         chart_data = df[chart_cols].copy()
 
-        chart_data = chart_data.dropna(subset=["Close"])
+#         chart_data = chart_data.dropna(subset=["Close"])
 
-        st.line_chart(
-            chart_data,
-            use_container_width=True,
-            height=400
-        )
+#         st.line_chart(
+#             chart_data,
+#             use_container_width=True,
+#             height=400
+#         )
 
-        # Show selected ticker's latest details
-        st.write("Latest Price:", df["Close"].iloc[-1])
+#         # Show selected ticker's latest details
+#         st.write("Latest Price:", df["Close"].iloc[-1])
 
-else:
+# else:
 
-    st.warning("No stocks available in watchlist.")
+#     st.warning("No stocks available in watchlist.")
