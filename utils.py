@@ -20,19 +20,24 @@ def show_data(data, data_hourly,concerned_data):
         
                 "Ticker": ticker,
                 "Price":  d["Close"],
-                "Change": d["Dist25_Change"],
+                "Change": d["Change"],
                 "Day High":   d["High"],
                 "Day Low":  d["Low"],
                 "Swing":  round(100*(d["High"]-d["Low"])/d["Low"],2),
                 "Volume":d["Volume"],
                 "Vol_sd":d["sd"],
                 "SMA25": d["SMA25"],
+                "Dist25": d["Dist25"],
                 "flag_SMA25Day": d["flag_counter"]-d["anti_flag_counter"],
                 "SMA100Hr": d1["SMA100"],
                 "flag_SMA100Hr": d1["flag_counter"]-d1["anti_flag_counter"],
                 "Angle":             d["Angle"],
                 "Angle_flag":        d["Angle_flag"],
-                "SD_flag":        d["sd_flag"]
+                "SD_flag":        d["sd_flag"],
+                "S1": d["s1"],
+                "S2": d["s2"],
+                "R1": d["r1"],
+                "R2": d["r2"],
                
             })
 

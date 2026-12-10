@@ -1,0 +1,1472 @@
+{
+    "ABB": {
+        "qty": 1000,
+        "highest_price": 7825.0,
+        "price": 7291.0,
+        "value": 7291000.0,
+        "sl": 6260.0
+    },
+    "APLAPOLLO": {
+        "qty": 1000,
+        "highest_price": 2312.0,
+        "price": 1615.0,
+        "value": 1615000.0,
+        "sl": 1850.0
+    },
+    "AUBANK": {
+        "qty": 1000,
+        "highest_price": 1144.0,
+        "price": 968.0,
+        "value": 968000.0,
+        "sl": 916.0
+    },
+    "ADANIENSOL": {
+        "qty": 1000,
+        "highest_price": 1789.0,
+        "price": 1290.0,
+        "value": 1290000.0,
+        "sl": 1432.0
+    },
+    "ADANIENT": {
+        "qty": 1000,
+        "highest_price": 3214.0,
+        "price": 2514.0,
+        "value": 2514000.0,
+        "sl": 2572.0
+    },
+    "ADANIGREEN": {
+        "qty": 1000,
+        "highest_price": 1559.0,
+        "price": 1186.0,
+        "value": 1186000.0,
+        "sl": 1248.0
+    },
+    "ADANIPORTS": {
+        "qty": 1000,
+        "highest_price": 1979.0,
+        "price": 1909.0,
+        "value": 1909000.0,
+        "sl": 1584.0
+    },
+    "ADANIPOWER": {
+        "qty": 1000,
+        "highest_price": 222.0,
+        "price": 185.0,
+        "value": 185000.0,
+        "sl": 178.0
+    },
+    "ABCAPITAL": {
+        "qty": 1000,
+        "highest_price": 431.0,
+        "price": 413.0,
+        "value": 413000.0,
+        "sl": 345.0
+    },
+    "ALKEM": {
+        "qty": 1000,
+        "highest_price": 5872.0,
+        "price": 5058.0,
+        "value": 5058000.0,
+        "sl": 4698.0
+    },
+    "AMBER": {
+        "qty": 1000,
+        "highest_price": 7873.0,
+        "price": 6970.0,
+        "value": 6970000.0,
+        "sl": 6299.0
+    },
+    "AMBUJACEM": {
+        "qty": 1000,
+        "highest_price": 450.0,
+        "price": 366.0,
+        "value": 366000.0,
+        "sl": 360.0
+    },
+    "ANGELONE": {
+        "qty": 1000,
+        "highest_price": 401.0,
+        "price": 389.0,
+        "value": 389000.0,
+        "sl": 321.0
+    },
+    "APOLLOHOSP": {
+        "qty": 1000,
+        "highest_price": 9415.0,
+        "price": 9360.0,
+        "value": 9360000.0,
+        "sl": 7532.0
+    },
+    "ASHOKLEY": {
+        "qty": 1000,
+        "highest_price": 182.0,
+        "price": 149.0,
+        "value": 149000.0,
+        "sl": 146.0
+    },
+    "ASIANPAINT": {
+        "qty": 1000,
+        "highest_price": 2857.0,
+        "price": 2575.0,
+        "value": 2575000.0,
+        "sl": 2286.0
+    },
+    "ASTRAL": {
+        "qty": 1000,
+        "highest_price": 1596.0,
+        "price": 1248.0,
+        "value": 1248000.0,
+        "sl": 1277.0
+    },
+    "ATHERENERG": {
+        "qty": 1000,
+        "highest_price": 2064.0,
+        "price": 2006.0,
+        "value": 2006000.0,
+        "sl": 1652.0
+    },
+    "AUROPHARMA": {
+        "qty": 1000,
+        "highest_price": 1956.0,
+        "price": 1900.0,
+        "value": 1900000.0,
+        "sl": 1565.0
+    },
+    "DMART": {
+        "qty": 1000,
+        "highest_price": 4125.0,
+        "price": 3585.0,
+        "value": 3585000.0,
+        "sl": 3300.0
+    },
+    "AXISBANK": {
+        "qty": 1000,
+        "highest_price": 1463.0,
+        "price": 1418.0,
+        "value": 1418000.0,
+        "sl": 1171.0
+    },
+    "BSE": {
+        "qty": 1000,
+        "highest_price": 4175.0,
+        "price": 4114.0,
+        "value": 4114000.0,
+        "sl": 3340.0
+    },
+    "BAJAJ-AUTO": {
+        "qty": 1000,
+        "highest_price": 12470.0,
+        "price": 10304.0,
+        "value": 10304000.0,
+        "sl": 9976.0
+    },
+    "BAJFINANCE": {
+        "qty": 1000,
+        "highest_price": 1176.0,
+        "price": 1090.0,
+        "value": 1090000.0,
+        "sl": 941.0
+    },
+    "BAJAJFINSV": {
+        "qty": 1000,
+        "highest_price": 2118.0,
+        "price": 1831.0,
+        "value": 1831000.0,
+        "sl": 1695.0
+    },
+    "BAJAJHLDNG": {
+        "qty": 1000,
+        "highest_price": 12899.0,
+        "price": 11424.0,
+        "value": 11424000.0,
+        "sl": 10320.0
+    },
+    "BANDHANBNK": {
+        "qty": 1000,
+        "highest_price": 214.0,
+        "price": 160.0,
+        "value": 160000.0,
+        "sl": 172.0
+    },
+    "BANKBARODA": {
+        "qty": 1000,
+        "highest_price": 298.0,
+        "price": 294.0,
+        "value": 294000.0,
+        "sl": 239.0
+    },
+    "BANKINDIA": {
+        "qty": 1000,
+        "highest_price": 184.0,
+        "price": 181.0,
+        "value": 181000.0,
+        "sl": 148.0
+    },
+    "MAHABANK": {
+        "qty": 1000,
+        "highest_price": 107.0,
+        "price": 105.0,
+        "value": 105000.0,
+        "sl": 86.0
+    },
+    "BDL": {
+        "qty": 1000,
+        "highest_price": 1427.0,
+        "price": 1127.0,
+        "value": 1127000.0,
+        "sl": 1142.0
+    },
+    "BEL": {
+        "qty": 1000,
+        "highest_price": 429.0,
+        "price": 411.0,
+        "value": 411000.0,
+        "sl": 344.0
+    },
+    "BHARATFORG": {
+        "qty": 1000,
+        "highest_price": 2295.0,
+        "price": 1888.0,
+        "value": 1888000.0,
+        "sl": 1836.0
+    },
+    "BHEL": {
+        "qty": 1000,
+        "highest_price": 464.0,
+        "price": 428.0,
+        "value": 428000.0,
+        "sl": 372.0
+    },
+    "BPCL": {
+        "qty": 1000,
+        "highest_price": 330.0,
+        "price": 297.0,
+        "value": 297000.0,
+        "sl": 264.0
+    },
+    "BHARTIARTL": {
+        "qty": 1000,
+        "highest_price": 2173.0,
+        "price": 2030.0,
+        "value": 2030000.0,
+        "sl": 1739.0
+    },
+    "BIOCON": {
+        "qty": 1000,
+        "highest_price": 442.0,
+        "price": 394.0,
+        "value": 394000.0,
+        "sl": 354.0
+    },
+    "BLUESTARCO": {
+        "qty": 1000,
+        "highest_price": 1850.0,
+        "price": 1770.0,
+        "value": 1770000.0,
+        "sl": 1480.0
+    },
+    "BOSCHLTD": {
+        "qty": 1000,
+        "highest_price": 57325.0,
+        "price": 56900.0,
+        "value": 56900000.0,
+        "sl": 45860.0
+    },
+    "BRITANNIA": {
+        "qty": 1000,
+        "highest_price": 5690.0,
+        "price": 4944.0,
+        "value": 4944000.0,
+        "sl": 4552.0
+    },
+    "CGPOWER": {
+        "qty": 1000,
+        "highest_price": 931.0,
+        "price": 810.0,
+        "value": 810000.0,
+        "sl": 745.0
+    },
+    "CANBK": {
+        "qty": 1000,
+        "highest_price": 140.0,
+        "price": 136.0,
+        "value": 136000.0,
+        "sl": 112.0
+    },
+    "CDSL": {
+        "qty": 1000,
+        "highest_price": 1511.0,
+        "price": 1433.0,
+        "value": 1433000.0,
+        "sl": 1209.0
+    },
+    "CHOLAFIN": {
+        "qty": 1000,
+        "highest_price": 1952.0,
+        "price": 1767.0,
+        "value": 1767000.0,
+        "sl": 1562.0
+    },
+    "CIPLA": {
+        "qty": 1000,
+        "highest_price": 1518.0,
+        "price": 1487.0,
+        "value": 1487000.0,
+        "sl": 1215.0
+    },
+    "COALINDIA": {
+        "qty": 1000,
+        "highest_price": 425.0,
+        "price": 389.0,
+        "value": 389000.0,
+        "sl": 340.0
+    },
+    "COCHINSHIP": {
+        "qty": 1000,
+        "highest_price": 1572.0,
+        "price": 1148.0,
+        "value": 1148000.0,
+        "sl": 1258.0
+    },
+    "COFORGE": {
+        "qty": 1000,
+        "highest_price": 2280.0,
+        "price": 2278.0,
+        "value": 2278000.0,
+        "sl": 1824.0
+    },
+    "COLPAL": {
+        "qty": 1000,
+        "highest_price": 2180.0,
+        "price": 1730.0,
+        "value": 1730000.0,
+        "sl": 1744.0
+    },
+    "CAMS": {
+        "qty": 1000,
+        "highest_price": 824.0,
+        "price": 736.0,
+        "value": 736000.0,
+        "sl": 660.0
+    },
+    "CONCOR": {
+        "qty": 1000,
+        "highest_price": 540.0,
+        "price": 407.0,
+        "value": 407000.0,
+        "sl": 432.0
+    },
+    "CROMPTON": {
+        "qty": 1000,
+        "highest_price": 271.0,
+        "price": 193.0,
+        "value": 193000.0,
+        "sl": 217.0
+    },
+    "CUMMINSIND": {
+        "qty": 1000,
+        "highest_price": 5658.0,
+        "price": 4295.0,
+        "value": 4295000.0,
+        "sl": 4527.0
+    },
+    "DLF": {
+        "qty": 1000,
+        "highest_price": 816.0,
+        "price": 788.0,
+        "value": 788000.0,
+        "sl": 653.0
+    },
+    "DABUR": {
+        "qty": 1000,
+        "highest_price": 434.0,
+        "price": 402.0,
+        "value": 402000.0,
+        "sl": 348.0
+    },
+    "DELHIVERY": {
+        "qty": 1000,
+        "highest_price": 491.0,
+        "price": 467.0,
+        "value": 467000.0,
+        "sl": 393.0
+    },
+    "DIVISLAB": {
+        "qty": 1000,
+        "highest_price": 12990.0,
+        "price": 12628.0,
+        "value": 12628000.0,
+        "sl": 10392.0
+    },
+    "DIXON": {
+        "qty": 1000,
+        "highest_price": 14988.0,
+        "price": 12895.0,
+        "value": 12895000.0,
+        "sl": 11991.0
+    },
+    "DRREDDY": {
+        "qty": 1000,
+        "highest_price": 1452.0,
+        "price": 1444.0,
+        "value": 1444000.0,
+        "sl": 1162.0
+    },
+    "ETERNAL": {
+        "qty": 1000,
+        "highest_price": 406.0,
+        "price": 402.0,
+        "value": 402000.0,
+        "sl": 325.0
+    },
+    "EICHERMOT": {
+        "qty": 1000,
+        "highest_price": 8360.0,
+        "price": 8229.0,
+        "value": 8229000.0,
+        "sl": 6688.0
+    },
+    "FORCEMOT": {
+        "qty": 1000,
+        "highest_price": 24675.0,
+        "price": 24070.0,
+        "value": 24070000.0,
+        "sl": 19740.0
+    },
+    "NYKAA": {
+        "qty": 1000,
+        "highest_price": 383.0,
+        "price": 381.0,
+        "value": 381000.0,
+        "sl": 307.0
+    },
+    "FORTIS": {
+        "qty": 1000,
+        "highest_price": 980.0,
+        "price": 879.0,
+        "value": 879000.0,
+        "sl": 784.0
+    },
+    "GAIL": {
+        "qty": 1000,
+        "highest_price": 203.0,
+        "price": 198.0,
+        "value": 198000.0,
+        "sl": 163.0
+    },
+    "GVT&D": {
+        "qty": 1000,
+        "highest_price": 4825.0,
+        "price": 4339.0,
+        "value": 4339000.0,
+        "sl": 3860.0
+    },
+    "GMRAIRPORT": {
+        "qty": 1000,
+        "highest_price": 112.0,
+        "price": 98.0,
+        "value": 98000.0,
+        "sl": 90.0
+    },
+    "GLENMARK": {
+        "qty": 1000,
+        "highest_price": 3063.0,
+        "price": 3058.0,
+        "value": 3058000.0,
+        "sl": 2451.0
+    },
+    "GODFRYPHLP": {
+        "qty": 1000,
+        "highest_price": 2362.0,
+        "price": 1759.0,
+        "value": 1759000.0,
+        "sl": 1890.0
+    },
+    "GODREJCP": {
+        "qty": 1000,
+        "highest_price": 1087.0,
+        "price": 898.0,
+        "value": 898000.0,
+        "sl": 870.0
+    },
+    "GODREJPROP": {
+        "qty": 1000,
+        "highest_price": 2180.0,
+        "price": 1856.0,
+        "value": 1856000.0,
+        "sl": 1744.0
+    },
+    "GRASIM": {
+        "qty": 1000,
+        "highest_price": 3411.0,
+        "price": 3139.0,
+        "value": 3139000.0,
+        "sl": 2729.0
+    },
+    "HCLTECH": {
+        "qty": 1000,
+        "highest_price": 1605.0,
+        "price": 1604.0,
+        "value": 1604000.0,
+        "sl": 1284.0
+    },
+    "HDFCAMC": {
+        "qty": 1000,
+        "highest_price": 2766.0,
+        "price": 2664.0,
+        "value": 2664000.0,
+        "sl": 2213.0
+    },
+    "HDFCBANK": {
+        "qty": 1000,
+        "highest_price": 878.0,
+        "price": 866.0,
+        "value": 866000.0,
+        "sl": 703.0
+    },
+    "HDFCLIFE": {
+        "qty": 1000,
+        "highest_price": 610.0,
+        "price": 576.0,
+        "value": 576000.0,
+        "sl": 488.0
+    },
+    "HAVELLS": {
+        "qty": 1000,
+        "highest_price": 1315.0,
+        "price": 1115.0,
+        "value": 1115000.0,
+        "sl": 1052.0
+    },
+    "HEROMOTOCO": {
+        "qty": 1000,
+        "highest_price": 5937.0,
+        "price": 5435.0,
+        "value": 5435000.0,
+        "sl": 4750.0
+    },
+    "HINDALCO": {
+        "qty": 1000,
+        "highest_price": 1088.0,
+        "price": 928.0,
+        "value": 928000.0,
+        "sl": 871.0
+    },
+    "HAL": {
+        "qty": 1000,
+        "highest_price": 5574.0,
+        "price": 5438.0,
+        "value": 5438000.0,
+        "sl": 4460.0
+    },
+    "HINDPETRO": {
+        "qty": 1000,
+        "highest_price": 405.0,
+        "price": 389.0,
+        "value": 389000.0,
+        "sl": 324.0
+    },
+    "HINDUNILVR": {
+        "qty": 1000,
+        "highest_price": 2272.0,
+        "price": 2233.0,
+        "value": 2233000.0,
+        "sl": 1818.0
+    },
+    "HINDZINC": {
+        "qty": 1000,
+        "highest_price": 632.0,
+        "price": 556.0,
+        "value": 556000.0,
+        "sl": 506.0
+    },
+    "POWERINDIA": {
+        "qty": 1000,
+        "highest_price": 36581.0,
+        "price": 31100.0,
+        "value": 31100000.0,
+        "sl": 29265.0
+    },
+    "HYUNDAI": {
+        "qty": 1000,
+        "highest_price": 2281.0,
+        "price": 1942.0,
+        "value": 1942000.0,
+        "sl": 1825.0
+    },
+    "ICICIBANK": {
+        "qty": 1000,
+        "highest_price": 1685.0,
+        "price": 1665.0,
+        "value": 1665000.0,
+        "sl": 1348.0
+    },
+    "ICICIGI": {
+        "qty": 1000,
+        "highest_price": 1778.0,
+        "price": 1681.0,
+        "value": 1681000.0,
+        "sl": 1423.0
+    },
+    "ICICIPRULI": {
+        "qty": 1000,
+        "highest_price": 526.0,
+        "price": 467.0,
+        "value": 467000.0,
+        "sl": 421.0
+    },
+    "IDFCFIRSTB": {
+        "qty": 1000,
+        "highest_price": 90.0,
+        "price": 83.0,
+        "value": 83000.0,
+        "sl": 72.0
+    },
+    "ITC": {
+        "qty": 1000,
+        "highest_price": 313.0,
+        "price": 300.0,
+        "value": 300000.0,
+        "sl": 251.0
+    },
+    "INDIANB": {
+        "qty": 1000,
+        "highest_price": 964.0,
+        "price": 928.0,
+        "value": 928000.0,
+        "sl": 772.0
+    },
+    "IEX": {
+        "qty": 1000,
+        "highest_price": 135.0,
+        "price": 110.0,
+        "value": 110000.0,
+        "sl": 108.0
+    },
+    "IOC": {
+        "qty": 1000,
+        "highest_price": 152.0,
+        "price": 148.0,
+        "value": 148000.0,
+        "sl": 122.0
+    },
+    "IRFC": {
+        "qty": 1000,
+        "highest_price": 90.0,
+        "price": 79.0,
+        "value": 79000.0,
+        "sl": 72.0
+    },
+    "IREDA": {
+        "qty": 1000,
+        "highest_price": 134.0,
+        "price": 121.0,
+        "value": 121000.0,
+        "sl": 108.0
+    },
+    "INDUSTOWER": {
+        "qty": 1000,
+        "highest_price": 402.0,
+        "price": 376.0,
+        "value": 376000.0,
+        "sl": 322.0
+    },
+    "INDUSINDBK": {
+        "qty": 1000,
+        "highest_price": 1078.0,
+        "price": 978.0,
+        "value": 978000.0,
+        "sl": 863.0
+    },
+    "NAUKRI": {
+        "qty": 1000,
+        "highest_price": 1388.0,
+        "price": 1300.0,
+        "value": 1300000.0,
+        "sl": 1111.0
+    },
+    "INFY": {
+        "qty": 1000,
+        "highest_price": 1262.0,
+        "price": 1252.0,
+        "value": 1252000.0,
+        "sl": 1010.0
+    },
+    "INOXWIND": {
+        "qty": 1000,
+        "highest_price": 81.0,
+        "price": 51.0,
+        "value": 51000.0,
+        "sl": 65.0
+    },
+    "INDIGO": {
+        "qty": 1000,
+        "highest_price": 5765.0,
+        "price": 5655.0,
+        "value": 5655000.0,
+        "sl": 4612.0
+    },
+    "JINDALSTEL": {
+        "qty": 1000,
+        "highest_price": 1196.0,
+        "price": 1148.0,
+        "value": 1148000.0,
+        "sl": 957.0
+    },
+    "JSWENERGY": {
+        "qty": 1000,
+        "highest_price": 583.0,
+        "price": 485.0,
+        "value": 485000.0,
+        "sl": 467.0
+    },
+    "JSWSTEEL": {
+        "qty": 1000,
+        "highest_price": 1370.0,
+        "price": 1358.0,
+        "value": 1358000.0,
+        "sl": 1096.0
+    },
+    "JIOFIN": {
+        "qty": 1000,
+        "highest_price": 268.0,
+        "price": 215.0,
+        "value": 215000.0,
+        "sl": 215.0
+    },
+    "JUBLFOOD": {
+        "qty": 1000,
+        "highest_price": 528.0,
+        "price": 409.0,
+        "value": 409000.0,
+        "sl": 423.0
+    },
+    "KEI": {
+        "qty": 1000,
+        "highest_price": 5899.0,
+        "price": 3827.0,
+        "value": 3827000.0,
+        "sl": 4720.0
+    },
+    "KPITTECH": {
+        "qty": 1000,
+        "highest_price": 657.0,
+        "price": 588.0,
+        "value": 588000.0,
+        "sl": 526.0
+    },
+    "KALYANKJIL": {
+        "qty": 1000,
+        "highest_price": 729.0,
+        "price": 709.0,
+        "value": 709000.0,
+        "sl": 584.0
+    },
+    "KAYNES": {
+        "qty": 1000,
+        "highest_price": 4118.0,
+        "price": 2715.0,
+        "value": 2715000.0,
+        "sl": 3295.0
+    },
+    "KFINTECH": {
+        "qty": 1000,
+        "highest_price": 1008.0,
+        "price": 976.0,
+        "value": 976000.0,
+        "sl": 807.0
+    },
+    "KOTAKBANK": {
+        "qty": 1000,
+        "highest_price": 537.0,
+        "price": 518.0,
+        "value": 518000.0,
+        "sl": 430.0
+    },
+    "LTF": {
+        "qty": 1000,
+        "highest_price": 327.0,
+        "price": 269.0,
+        "value": 269000.0,
+        "sl": 262.0
+    },
+    "LICHSGFIN": {
+        "qty": 1000,
+        "highest_price": 626.0,
+        "price": 590.0,
+        "value": 590000.0,
+        "sl": 501.0
+    },
+    "LTM": {
+        "qty": 1000,
+        "highest_price": 4822.0,
+        "price": 4570.0,
+        "value": 4570000.0,
+        "sl": 3858.0
+    },
+    "LT": {
+        "qty": 1000,
+        "highest_price": 4259.0,
+        "price": 4137.0,
+        "value": 4137000.0,
+        "sl": 3408.0
+    },
+    "LAURUSLABS": {
+        "qty": 1000,
+        "highest_price": 2777.0,
+        "price": 2715.0,
+        "value": 2715000.0,
+        "sl": 2222.0
+    },
+    "LICI": {
+        "qty": 1000,
+        "highest_price": 434.0,
+        "price": 411.0,
+        "value": 411000.0,
+        "sl": 348.0
+    },
+    "LODHA": {
+        "qty": 1000,
+        "highest_price": 1340.0,
+        "price": 1187.0,
+        "value": 1187000.0,
+        "sl": 1072.0
+    },
+    "LUPIN": {
+        "qty": 1000,
+        "highest_price": 2524.0,
+        "price": 2124.0,
+        "value": 2124000.0,
+        "sl": 2020.0
+    },
+    "M&M": {
+        "qty": 1000,
+        "highest_price": 3570.0,
+        "price": 3366.0,
+        "value": 3366000.0,
+        "sl": 2856.0
+    },
+    "MANAPPURAM": {
+        "qty": 1000,
+        "highest_price": 379.0,
+        "price": 271.0,
+        "value": 271000.0,
+        "sl": 304.0
+    },
+    "MANKIND": {
+        "qty": 1000,
+        "highest_price": 2790.0,
+        "price": 2758.0,
+        "value": 2758000.0,
+        "sl": 2232.0
+    },
+    "MARICO": {
+        "qty": 1000,
+        "highest_price": 950.0,
+        "price": 928.0,
+        "value": 928000.0,
+        "sl": 760.0
+    },
+    "MARUTI": {
+        "qty": 1000,
+        "highest_price": 14333.0,
+        "price": 13500.0,
+        "value": 13500000.0,
+        "sl": 11467.0
+    },
+    "MFSL": {
+        "qty": 1000,
+        "highest_price": 1605.0,
+        "price": 1393.0,
+        "value": 1393000.0,
+        "sl": 1284.0
+    },
+    "MAXHEALTH": {
+        "qty": 1000,
+        "highest_price": 1136.0,
+        "price": 1079.0,
+        "value": 1079000.0,
+        "sl": 909.0
+    },
+    "MAZDOCK": {
+        "qty": 1000,
+        "highest_price": 2649.0,
+        "price": 1942.0,
+        "value": 1942000.0,
+        "sl": 2120.0
+    },
+    "MOTILALOFS": {
+        "qty": 1000,
+        "highest_price": 1291.0,
+        "price": 1279.0,
+        "value": 1279000.0,
+        "sl": 1033.0
+    },
+    "MPHASIS": {
+        "qty": 1000,
+        "highest_price": 2711.0,
+        "price": 2523.0,
+        "value": 2523000.0,
+        "sl": 2169.0
+    },
+    "MCX": {
+        "qty": 1000,
+        "highest_price": 4179.0,
+        "price": 4146.0,
+        "value": 4146000.0,
+        "sl": 3344.0
+    },
+    "MUTHOOTFIN": {
+        "qty": 1000,
+        "highest_price": 3246.0,
+        "price": 2619.0,
+        "value": 2619000.0,
+        "sl": 2597.0
+    },
+    "NBCC": {
+        "qty": 1000,
+        "highest_price": 98.0,
+        "price": 73.0,
+        "value": 73000.0,
+        "sl": 79.0
+    },
+    "NHPC": {
+        "qty": 1000,
+        "highest_price": 84.0,
+        "price": 78.0,
+        "value": 78000.0,
+        "sl": 68.0
+    },
+    "NMDC": {
+        "qty": 1000,
+        "highest_price": 88.0,
+        "price": 67.0,
+        "value": 67000.0,
+        "sl": 71.0
+    },
+    "NTPC": {
+        "qty": 1000,
+        "highest_price": 346.0,
+        "price": 317.0,
+        "value": 317000.0,
+        "sl": 277.0
+    },
+    "NATIONALUM": {
+        "qty": 1000,
+        "highest_price": 415.0,
+        "price": 307.0,
+        "value": 307000.0,
+        "sl": 332.0
+    },
+    "NESTLEIND": {
+        "qty": 1000,
+        "highest_price": 1553.0,
+        "price": 1297.0,
+        "value": 1297000.0,
+        "sl": 1243.0
+    },
+    "NAM-INDIA": {
+        "qty": 1000,
+        "highest_price": 1257.0,
+        "price": 1007.0,
+        "value": 1007000.0,
+        "sl": 1006.0
+    },
+    "OBEROIRLTY": {
+        "qty": 1000,
+        "highest_price": 2002.0,
+        "price": 1894.0,
+        "value": 1894000.0,
+        "sl": 1602.0
+    },
+    "ONGC": {
+        "qty": 1000,
+        "highest_price": 244.0,
+        "price": 221.0,
+        "value": 221000.0,
+        "sl": 196.0
+    },
+    "OIL": {
+        "qty": 1000,
+        "highest_price": 506.0,
+        "price": 436.0,
+        "value": 436000.0,
+        "sl": 405.0
+    },
+    "PAYTM": {
+        "qty": 1000,
+        "highest_price": 1960.0,
+        "price": 1718.0,
+        "value": 1718000.0,
+        "sl": 1568.0
+    },
+    "OFSS": {
+        "qty": 1000,
+        "highest_price": 12540.0,
+        "price": 9800.0,
+        "value": 9800000.0,
+        "sl": 10032.0
+    },
+    "POLICYBZR": {
+        "qty": 1000,
+        "highest_price": 1905.0,
+        "price": 1230.0,
+        "value": 1230000.0,
+        "sl": 1524.0
+    },
+    "PGEL": {
+        "qty": 1000,
+        "highest_price": 644.0,
+        "price": 557.0,
+        "value": 557000.0,
+        "sl": 516.0
+    },
+    "PIIND": {
+        "qty": 1000,
+        "highest_price": 2835.0,
+        "price": 1603.0,
+        "value": 1603000.0,
+        "sl": 2268.0
+    },
+    "PNBHOUSING": {
+        "qty": 1000,
+        "highest_price": 1226.0,
+        "price": 1140.0,
+        "value": 1140000.0,
+        "sl": 981.0
+    },
+    "PAGEIND": {
+        "qty": 1000,
+        "highest_price": 41162.0,
+        "price": 31705.0,
+        "value": 31705000.0,
+        "sl": 32930.0
+    },
+    "PATANJALI": {
+        "qty": 1000,
+        "highest_price": 435.0,
+        "price": 397.0,
+        "value": 397000.0,
+        "sl": 348.0
+    },
+    "PERSISTENT": {
+        "qty": 1000,
+        "highest_price": 6505.0,
+        "price": 6425.0,
+        "value": 6425000.0,
+        "sl": 5204.0
+    },
+    "PETRONET": {
+        "qty": 1000,
+        "highest_price": 348.0,
+        "price": 346.0,
+        "value": 346000.0,
+        "sl": 279.0
+    },
+    "PIDILITIND": {
+        "qty": 1000,
+        "highest_price": 1708.0,
+        "price": 1560.0,
+        "value": 1560000.0,
+        "sl": 1367.0
+    },
+    "POLYCAB": {
+        "qty": 1000,
+        "highest_price": 9445.0,
+        "price": 7539.0,
+        "value": 7539000.0,
+        "sl": 7556.0
+    },
+    "PFC": {
+        "qty": 1000,
+        "highest_price": 419.0,
+        "price": 320.0,
+        "value": 320000.0,
+        "sl": 336.0
+    },
+    "POWERGRID": {
+        "qty": 1000,
+        "highest_price": 289.0,
+        "price": 269.0,
+        "value": 269000.0,
+        "sl": 232.0
+    },
+    "PREMIERENE": {
+        "qty": 1000,
+        "highest_price": 1086.0,
+        "price": 834.0,
+        "value": 834000.0,
+        "sl": 869.0
+    },
+    "PRESTIGE": {
+        "qty": 1000,
+        "highest_price": 1892.0,
+        "price": 1774.0,
+        "value": 1774000.0,
+        "sl": 1514.0
+    },
+    "PNB": {
+        "qty": 1000,
+        "highest_price": 156.0,
+        "price": 153.0,
+        "value": 153000.0,
+        "sl": 125.0
+    },
+    "RBLBANK": {
+        "qty": 1000,
+        "highest_price": 430.0,
+        "price": 416.0,
+        "value": 416000.0,
+        "sl": 344.0
+    },
+    "RECLTD": {
+        "qty": 1000,
+        "highest_price": 371.0,
+        "price": 291.0,
+        "value": 291000.0,
+        "sl": 297.0
+    },
+    "RADICO": {
+        "qty": 1000,
+        "highest_price": 4809.0,
+        "price": 4624.0,
+        "value": 4624000.0,
+        "sl": 3848.0
+    },
+    "RVNL": {
+        "qty": 1000,
+        "highest_price": 236.0,
+        "price": 188.0,
+        "value": 188000.0,
+        "sl": 189.0
+    },
+    "RELIANCE": {
+        "qty": 1000,
+        "highest_price": 1402.0,
+        "price": 1324.0,
+        "value": 1324000.0,
+        "sl": 1122.0
+    },
+    "SAGILITY": {
+        "qty": 1000,
+        "highest_price": 47.0,
+        "price": 46.0,
+        "value": 46000.0,
+        "sl": 38.0
+    },
+    "SBICARD": {
+        "qty": 1000,
+        "highest_price": 675.0,
+        "price": 570.0,
+        "value": 570000.0,
+        "sl": 540.0
+    },
+    "SBILIFE": {
+        "qty": 1000,
+        "highest_price": 1916.0,
+        "price": 1817.0,
+        "value": 1817000.0,
+        "sl": 1533.0
+    },
+    "SHREECEM": {
+        "qty": 1000,
+        "highest_price": 27550.0,
+        "price": 23870.0,
+        "value": 23870000.0,
+        "sl": 22040.0
+    },
+    "SRF": {
+        "qty": 1000,
+        "highest_price": 2964.0,
+        "price": 2697.0,
+        "value": 2697000.0,
+        "sl": 2372.0
+    },
+    "MOTHERSON": {
+        "qty": 1000,
+        "highest_price": 173.0,
+        "price": 169.0,
+        "value": 169000.0,
+        "sl": 139.0
+    },
+    "SHRIRAMFIN": {
+        "qty": 1000,
+        "highest_price": 1145.0,
+        "price": 914.0,
+        "value": 914000.0,
+        "sl": 916.0
+    },
+    "SIEMENS": {
+        "qty": 1000,
+        "highest_price": 4149.0,
+        "price": 3680.0,
+        "value": 3680000.0,
+        "sl": 3320.0
+    },
+    "SOLARINDS": {
+        "qty": 1000,
+        "highest_price": 22700.0,
+        "price": 20200.0,
+        "value": 20200000.0,
+        "sl": 18160.0
+    },
+    "SONACOMS": {
+        "qty": 1000,
+        "highest_price": 994.0,
+        "price": 983.0,
+        "value": 983000.0,
+        "sl": 796.0
+    },
+    "SBIN": {
+        "qty": 1000,
+        "highest_price": 1182.0,
+        "price": 1132.0,
+        "value": 1132000.0,
+        "sl": 946.0
+    },
+    "SAIL": {
+        "qty": 1000,
+        "highest_price": 198.0,
+        "price": 162.0,
+        "value": 162000.0,
+        "sl": 159.0
+    },
+    "SUNPHARMA": {
+        "qty": 1000,
+        "highest_price": 2047.0,
+        "price": 1937.0,
+        "value": 1937000.0,
+        "sl": 1638.0
+    },
+    "SUPREMEIND": {
+        "qty": 1000,
+        "highest_price": 3696.0,
+        "price": 3125.0,
+        "value": 3125000.0,
+        "sl": 2957.0
+    },
+    "SUZLON": {
+        "qty": 1000,
+        "highest_price": 54.0,
+        "price": 34.0,
+        "value": 34000.0,
+        "sl": 44.0
+    },
+    "SWIGGY": {
+        "qty": 1000,
+        "highest_price": 305.0,
+        "price": 182.0,
+        "value": 182000.0,
+        "sl": 244.0
+    },
+    "TATACONSUM": {
+        "qty": 1000,
+        "highest_price": 1186.0,
+        "price": 1145.0,
+        "value": 1145000.0,
+        "sl": 949.0
+    },
+    "TVSMOTOR": {
+        "qty": 1000,
+        "highest_price": 4636.0,
+        "price": 4404.0,
+        "value": 4404000.0,
+        "sl": 3709.0
+    },
+    "TCS": {
+        "qty": 1000,
+        "highest_price": 2743.0,
+        "price": 2693.0,
+        "value": 2693000.0,
+        "sl": 2195.0
+    },
+    "TATAELXSI": {
+        "qty": 1000,
+        "highest_price": 4182.0,
+        "price": 4180.0,
+        "value": 4180000.0,
+        "sl": 3346.0
+    },
+    "TMPV": {
+        "qty": 1000,
+        "highest_price": 353.0,
+        "price": 260.0,
+        "value": 260000.0,
+        "sl": 283.0
+    },
+    "TATAPOWER": {
+        "qty": 1000,
+        "highest_price": 390.0,
+        "price": 324.0,
+        "value": 324000.0,
+        "sl": 312.0
+    },
+    "TATASTEEL": {
+        "qty": 1000,
+        "highest_price": 194.0,
+        "price": 163.0,
+        "value": 163000.0,
+        "sl": 156.0
+    },
+    "TECHM": {
+        "qty": 1000,
+        "highest_price": 973.0,
+        "price": 962.0,
+        "value": 962000.0,
+        "sl": 779.0
+    },
+    "FEDERALBNK": {
+        "qty": 1000,
+        "highest_price": 378.0,
+        "price": 353.0,
+        "value": 353000.0,
+        "sl": 303.0
+    },
+    "INDHOTEL": {
+        "qty": 1000,
+        "highest_price": 934.0,
+        "price": 920.0,
+        "value": 920000.0,
+        "sl": 748.0
+    },
+    "PHOENIXLTD": {
+        "qty": 1000,
+        "highest_price": 2565.0,
+        "price": 2257.0,
+        "value": 2257000.0,
+        "sl": 2052.0
+    },
+    "TITAN": {
+        "qty": 1000,
+        "highest_price": 5187.0,
+        "price": 4765.0,
+        "value": 4765000.0,
+        "sl": 4150.0
+    },
+    "TORNTPHARM": {
+        "qty": 1000,
+        "highest_price": 5250.0,
+        "price": 5030.0,
+        "value": 5030000.0,
+        "sl": 4200.0
+    },
+    "TRENT": {
+        "qty": 1000,
+        "highest_price": 3465.0,
+        "price": 3295.0,
+        "value": 3295000.0,
+        "sl": 2772.0
+    },
+    "TIINDIA": {
+        "qty": 1000,
+        "highest_price": 2989.0,
+        "price": 2228.0,
+        "value": 2228000.0,
+        "sl": 2392.0
+    },
+    "UNOMINDA": {
+        "qty": 1000,
+        "highest_price": 1456.0,
+        "price": 1429.0,
+        "value": 1429000.0,
+        "sl": 1165.0
+    },
+    "UPL": {
+        "qty": 1000,
+        "highest_price": 623.0,
+        "price": 551.0,
+        "value": 551000.0,
+        "sl": 499.0
+    },
+    "ULTRACEMCO": {
+        "qty": 1000,
+        "highest_price": 12988.0,
+        "price": 12235.0,
+        "value": 12235000.0,
+        "sl": 10391.0
+    },
+    "UNIONBANK": {
+        "qty": 1000,
+        "highest_price": 220.0,
+        "price": 211.0,
+        "value": 211000.0,
+        "sl": 176.0
+    },
+    "UNITDSPR": {
+        "qty": 1000,
+        "highest_price": 1563.0,
+        "price": 1450.0,
+        "value": 1450000.0,
+        "sl": 1251.0
+    },
+    "VBL": {
+        "qty": 1000,
+        "highest_price": 472.0,
+        "price": 433.0,
+        "value": 433000.0,
+        "sl": 378.0
+    },
+    "VEDL": {
+        "qty": 1000,
+        "highest_price": 285.0,
+        "price": 243.0,
+        "value": 243000.0,
+        "sl": 228.0
+    },
+    "VMM": {
+        "qty": 1000,
+        "highest_price": 115.0,
+        "price": 86.0,
+        "value": 86000.0,
+        "sl": 92.0
+    },
+    "IDEA": {
+        "qty": 1000,
+        "highest_price": 16.0,
+        "price": 11.0,
+        "value": 11000.0,
+        "sl": 13.0
+    },
+    "VOLTAS": {
+        "qty": 1000,
+        "highest_price": 1369.0,
+        "price": 1237.0,
+        "value": 1237000.0,
+        "sl": 1096.0
+    },
+    "WAAREEENER": {
+        "qty": 1000,
+        "highest_price": 2833.0,
+        "price": 2380.0,
+        "value": 2380000.0,
+        "sl": 2267.0
+    },
+    "WIPRO": {
+        "qty": 1000,
+        "highest_price": 205.0,
+        "price": 204.0,
+        "value": 204000.0,
+        "sl": 164.0
+    },
+    "YESBANK": {
+        "qty": 1000,
+        "highest_price": 24.0,
+        "price": 18.0,
+        "value": 18000.0,
+        "sl": 20.0
+    },
+    "ZYDUSLIFE": {
+        "qty": 1000,
+        "highest_price": 1267.0,
+        "price": 1230.0,
+        "value": 1230000.0,
+        "sl": 1014.0
+    },
+    "nifty": {
+        "qty": 1000,
+        "highest_price": 26151.0,
+        "price": 25963.0,
+        "value": 25963000.0,
+        "sl": 20921.0
+    }
+}

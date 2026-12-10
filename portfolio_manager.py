@@ -41,36 +41,7 @@ class PortfolioManager:
         return hp
        
     
-    # # =========================================================================
-    # # Update current portfolio
-    # # =========================================================================
-    # def update_current_portfolio(self):
-    #     """
-    #     Update current portfolio with latest prices.
-    #     """
-
-    #     for ticker in self.portfolio:
-
-    #         row = self.data[ticker].iloc[-1]
-
-    #         if row is None:
-    #             continue
-
-    #         highest_price = np.floor(row["High"])
-            
-    #         price = np.floor(row["Close"])
-    #         value= price*self.portfolio[ticker]["qty"]
-            
-
-    #         self.portfolio[ticker]["price"] = price
-    #         self.portfolio[ticker]["value"] = value
-
-    #         if highest_price > self.portfolio[ticker]["highest_price"]:
-    #             self.portfolio[ticker]["highest_price"] = price
-            
-    #         self.portfolio[ticker]["sl"] = np.ceil(self.portfolio[ticker]["highest_price"] * (100 - self.stoploss) / 100)
-
-    #     return self.portfolio
+   
     # =========================================================================
     # Update current portfolio
     # =========================================================================
@@ -119,16 +90,20 @@ class PortfolioManager:
         for ticker in self.data:
 
             row = self.data[ticker].iloc[-1]
-            row_hourly = self.data_hourly[ticker].iloc[-1]
-
+            try:
+                row_hourly = self.data_hourly[ticker].iloc[-1]
+            except:
+                row_hourly={"flag_counter":0}
 
             if row is None:
                 continue
+            if row_hourly is None:
+                continue
 
-            if row['SMA25']>row['SMA100'] and row_hourly['SMA25']>row_hourly['SMA100']:
+            
 
-                if row['flag_counter']>5 and row["Angle"]>20 and row["Angle_flag"] and row_hourly['flag_counter']>5:
-                        
+            if row["Angle"]>20 and row["Angle_flag"] and row_hourly['flag_counter']>10:
+            
                         buy_list[ticker] = row["Dist25"]
 
         buy_list = dict(
@@ -139,37 +114,6 @@ class PortfolioManager:
         )
 
         return list(buy_list.keys())
-
-    # # =========================================================================
-    # # Buy candidates hourly
-    # # =========================================================================
-    # def get_buy_candidates_hourly(self, dist_low, dist_high):
-    #     """
-    #     Find stocks eligible for buying.
-    #     """
-
-    #     buy_list = {}
-
-    #     for ticker in self.data:
-
-    #         row = self.data_hourly[ticker].iloc[-1]
-
-    #         if row is None:
-    #             continue
-
-    #         if row["flag"]:
-
-    #                 if row['flag_counter']>10 and row["Angle"]>0 and row["Angle_flag"]:
-    #                     buy_list[ticker] = row["Dist25"]
-
-    #     buy_list = dict(
-    #         sorted(
-    #             buy_list.items(),
-    #             key=lambda x: x[1],reverse=True
-    #         )
-    #     )
-
-    #     return list(buy_list.keys())
 
     # =========================================================================
     # Sell stock
@@ -233,36 +177,30 @@ class PortfolioManager:
         list
         """
 
-        sell = {}
+        sell = []
 
         for ticker in self.portfolio:
             
             row = self.data[ticker].iloc[-1]
-            row_hourly = self.data_hourly[ticker].iloc[-1]
+            try:
+                row_hourly = self.data_hourly[ticker].iloc[-1]
+            except:
+                row_hourly={"flag_counter":0}
 
-            #if row["Close"] < row['SMA25']*.98 and row['anti_flag_counter']>5 and row['Angle']<0:
-            #if row['anti_flag_counter']>10 and row['Angle']<20:
-            #if (row['anti_flag_counter']>10 and row['Angle']<20) or self.portfolio[ticker]['price']<self.portfolio[ticker]['sl']:
+            if row is None:
+                continue
+            if row_hourly is None:
+                continue
+            
+            if  row['Angle']<0 and row['Angle_flag']==False and row_hourly['anti_flag_counter']>5:
                 
-            if row['SMA25']<row['SMA100'] and row_hourly['SMA25']<row_hourly['SMA100']:
-                if row['anti_flag_counter']>5 and  row['Angle_flag']==False and row_hourly['anti_flag_counter']>5:
-                #if row["price"] <= row['sl']:
+            #if row["price"] <= row['sl']:
+
+                sell.append(ticker)
+
+        return sell
     
-                    #sell.append(ticker)
-                    sell[ticker]=row['Angle']
-            sell = dict(
-                sorted(
-                    sell.items(),
-                    key=lambda x: x[1]#,reverse=True
-                )
-            )
-
-        return list(sell.keys())
-
-    # =============================================================================
-    # get sell list hourly
-    # =============================================================================
-    def get_sell_list_hourly(self):
+    def get_Overall_sell_list(self):
         """
         Find all stocks that should be sold.
 
@@ -271,23 +209,28 @@ class PortfolioManager:
         list
         """
 
-        sell = {}
+        sell = []
 
-        for ticker in self.portfolio:
+        for ticker in self.data:
             
-            row = self.data_hourly[ticker].iloc[-1]
+            row = self.data[ticker].iloc[-1]
+            try:
+                row_hourly = self.data_hourly[ticker].iloc[-1]
+            except:
+                row_hourly={"flag_counter":0}
 
-            if row['anti_flag_counter']>10 and row['Angle']<0 and row['Angle_flag']==False:
+            if row is None:
+                continue
+            if row_hourly is None:
+                continue
+            
+            if  row['Angle']<0 and row['Angle_flag']==False and row_hourly['anti_flag_counter']>5:
+                
+            #if row["price"] <= row['sl']:
 
-                sell[ticker]=row['Angle']
-            sell = dict(
-                sorted(
-                    sell.items(),
-                    key=lambda x: x[1]#,reverse=True
-                )
-            )
+                sell.append(ticker)
 
-        return list(sell.keys())
+        return sell
     
     def increase_exposure_candidates(self):
         stocks=[]
@@ -301,7 +244,8 @@ class PortfolioManager:
         stocks=[]
         for i in self.portfolio:
             row= self.data[i].iloc[-1]
-            if row['Angle']<0 and row['Angle_flag']==False:
+            row_hourly = self.data_hourly[i].iloc[-1]
+            if row['Angle']<20 and row['Angle_flag']==False and row_hourly['anti_flag_counter']>0 and row_hourly['anti_flag_counter']>0:
                 stocks.append(i)
         return stocks
 
