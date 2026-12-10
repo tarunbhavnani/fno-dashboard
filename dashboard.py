@@ -12,16 +12,6 @@ Created on Tue Aug  4 20:04:08 2026
 import json
 import pandas as pd
 import streamlit as st
-import plotly.graph_objects as go
-from charts import (
-    stock_chart,
-    allocation_chart,
-    holdings_chart,
-    stoploss_chart,
-    drawdown_chart,
-    volume_chart,
-    distance_chart
-)
 from config import *
 from get_data import download_data, prepare_indicators,download_data_hourly,download_nifty,download_nifty_hourly
 from portfolio_manager import PortfolioManager
